@@ -1,0 +1,18 @@
+[
+  {
+    "pmid": "31670853",
+    "doi": "10.1111/add.14875",
+    "title": "Washington's privatization of liquor: effects on household alcohol purchases from Initiative 1183",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31670853/",
+    "topics": ["acs_retail_dist_spirits", "acs_whole_dist_spirits"],
+    "laws": ["wa-2011-i-1183"]
+  },
+  {
+    "pmid": "27262730",
+    "doi": "10.1111/add.13481",
+    "title": "Estimated increase in cross-border purchases by Washington residents following liquor privatization and implications for alcohol consumption trends",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27262730/",
+    "topics": ["acs_retail_dist_spirits"],
+    "laws": ["wa-2011-i-1183"]
+  }
+]

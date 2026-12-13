@@ -1,0 +1,134 @@
+[
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "hsf_insur_parity_alc_rel_treat",
+    "effective_date": "2010-01-01"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "abp_whole_pricing_pract_and_rest",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "abt_beer",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "abt_distilled_spirits",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "abt_wine",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_retail_dist_beer",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_retail_dist_spirits",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_retail_dist_wine",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_whole_dist_beer",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_whole_dist_spirits",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "acs_whole_dist_wine",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "rts_bev_serv_train_related_prac",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "53",
+    "jurisdiction": "Washington",
+    "topic": "udr_min_age_for_off_prem_sllers",
+    "effective_date": "2011-12-08"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "abp_whole_pricing_pract_and_rest",
+    "effective_date": "2011-07-01"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "acs_retail_dist_wine",
+    "effective_date": "2011-07-01"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "acs_whole_dist_wine",
+    "effective_date": "2011-07-01"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "acs_retail_dist_spirits",
+    "effective_date": "2012-07-01"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "acs_whole_dist_spirits",
+    "effective_date": "2012-07-01"
+  },
+  {
+    "fips": "16",
+    "jurisdiction": "Idaho",
+    "topic": "rts_keg_registration",
+    "effective_date": "2013-07-01"
+  },
+  {
+    "fips": "41",
+    "jurisdiction": "Oregon",
+    "topic": "udr_furn_alc_to_minors",
+    "effective_date": "2010-01-01"
+  },
+  {
+    "fips": "41",
+    "jurisdiction": "Oregon",
+    "topic": "pac_priority_treat",
+    "effective_date": "2013-08-09"
+  },
+  {
+    "fips": "41",
+    "jurisdiction": "Oregon",
+    "topic": "pad_priority_treat",
+    "effective_date": "2013-08-09"
+  }
+]

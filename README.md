@@ -4,6 +4,8 @@
 
 Source: National Institute on Alcohol Abuse and Alcoholism (NIAAA), Alcohol Policy Information System (APIS). Cite NIAAA APIS and identify this December 8, 2026 snapshot in derived work.
 
+[Weekly reviewer and pilot ledger](reviewer/README.md)
+
 ## National APIS alcohol policy data, version 0.1.0
 
 This release combines 48 selectable topics from the December 8, 2026 export menu. Forty-one topics appear under APIS Policy Topics, including Pregnancy and Drugs, and seven appear under Cannabis Policy Topics. The table of coverage has a record for every state and D.C. for every topic, plus federal rows as supplied by APIS. The separate COVID-19 collection is outside this release. The published windows vary by topic.

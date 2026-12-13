@@ -1,0 +1,147 @@
+[
+  {
+    "fips": "53",
+    "topic": "hsf_insur_parity_alc_rel_treat",
+    "effective_date": "2010-01-01",
+    "disposition": "needs source",
+    "reason": "Washington phased in mental-health parity, but the legislative report does not establish that this alcohol-treatment deductible and service-limit change took effect on January 1, 2010.",
+    "instrument_id": null,
+    "provision": null,
+    "milestones": [],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2005-06/Htm/Bill%20Reports/House%20Historical/1154-S%20BRH%20APH.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "abp_whole_pricing_pract_and_rest",
+    "effective_date": "2011-12-08",
+    "disposition": "verified link",
+    "reason": "The initiative removed wholesale wine pricing restrictions and authorized different distribution arrangements. The APIS record adds a spirits licensing regime and removes coded wine pricing restrictions at the same boundary.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "Wholesale wine pricing and distribution provisions in Part II, and spirits licensing in §§ 103 and 105",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "abt_beer",
+    "effective_date": "2011-12-08",
+    "disposition": "conflicting evidence",
+    "reason": "The APIS boundary changes the control field. The new licensing provisions concern spirits, and the cited enactment does not establish a change to the beer excise rate.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "§§ 103, 105 and 301",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "abt_distilled_spirits",
+    "effective_date": "2011-12-08",
+    "disposition": "verified link",
+    "reason": "The APIS row adds spirits wholesale and retail percentage fields. I-1183 established the new spirits license revenue fees, including 17 percent retail and 10 percent initial distribution. Section 301 addresses existing spirits taxes during the transition. The link does not imply that the initiative enacted every component of the APIS tax figures.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "§§ 103(4), 105 and 301",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.630"
+      },
+      {
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.055"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "abt_wine",
+    "effective_date": "2011-12-08",
+    "disposition": "conflicting evidence",
+    "reason": "The initiative rewrites wine pricing and distribution. The cited provisions do not establish a change to the wine excise rate at this boundary.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "Part II and § 301",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  }
+]

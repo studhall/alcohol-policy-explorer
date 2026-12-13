@@ -1,0 +1,169 @@
+[
+  {
+    "fips": "53",
+    "topic": "acs_retail_dist_beer",
+    "effective_date": "2011-12-08",
+    "disposition": "needs source",
+    "reason": "The same transition date appears in beer retail data. The initiative establishes private spirits retail, but the precise APIS beer coding boundary requires corroboration.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "§ 103",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "acs_retail_dist_spirits",
+    "effective_date": "2011-12-08",
+    "disposition": "verified link",
+    "reason": "The initiative creates the private retail spirits license. The provision matches APIS switching from state control to private licenses.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "§ 103, codified at RCW 66.24.630",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.630"
+      },
+      {
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "acs_retail_dist_wine",
+    "effective_date": "2011-12-08",
+    "disposition": "needs source",
+    "reason": "The initiative changes wine distribution practices. Evidence is still needed that the conditions match the specific retail system classification at this APIS boundary.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "Part II",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "acs_whole_dist_beer",
+    "effective_date": "2011-12-08",
+    "disposition": "needs source",
+    "reason": "The initiative mentions licensed beer distributors, but the legal provision responsible for the APIS beer wholesale classification change is uncertain.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "Part II",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      }
+    ]
+  },
+  {
+    "fips": "53",
+    "topic": "acs_whole_dist_spirits",
+    "effective_date": "2011-12-08",
+    "disposition": "verified link",
+    "reason": "The initiative creates the private spirits distributor license, matching the APIS wholesale transition.",
+    "instrument_id": "wa-2011-i-1183",
+    "provision": "§ 105, codified at RCW 66.24.055",
+    "milestones": [
+      {
+        "date": "2011-11-08",
+        "label": "Voters approved initiative",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2011-12-08",
+        "label": "Initiative effective",
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "date": "2012-06-01",
+        "label": "Private retail spirits sales began",
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+      },
+      {
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.055"
+      },
+      {
+        "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+      }
+    ]
+  }
+]

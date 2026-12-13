@@ -1,0 +1,162 @@
+[
+  {
+    "fips": "16",
+    "topic": "acs_whole_dist_wine",
+    "effective_date": "2011-07-01",
+    "disposition": "verified link",
+    "reason": "The legislation authorizes the division to import and distribute wine above 16 percent ABV and addresses wholesaling under the wine law.",
+    "instrument_id": "id-2011-s1114",
+    "provision": "§§ 1–3, Idaho Code §§ 23-105, 23-203 and 23-1302",
+    "milestones": [
+      {
+        "date": "2011-03-25",
+        "label": "Governor signed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+      },
+      {
+        "date": "2011-07-01",
+        "label": "Effective",
+        "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2011/legislation/S1114.pdf#page=2"
+      },
+      {
+        "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+      }
+    ]
+  },
+  {
+    "fips": "16",
+    "topic": "acs_retail_dist_spirits",
+    "effective_date": "2012-07-01",
+    "disposition": "verified link",
+    "reason": "The enacted bill changes the statutory spirits threshold from weight to volume and revises state sale authority. The new four-percent-by-volume cutoff appears in the APIS retail coding.",
+    "instrument_id": "id-2012-h0516",
+    "provision": "§§ 1 and 3, Idaho Code §§ 23-105 and 23-203",
+    "milestones": [
+      {
+        "date": "2012-02-14",
+        "label": "House passed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-03-15",
+        "label": "Senate passed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-03-23",
+        "label": "Governor signed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-07-01",
+        "label": "Effective",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2012/legislation/H0516.pdf"
+      }
+    ]
+  },
+  {
+    "fips": "16",
+    "topic": "acs_whole_dist_spirits",
+    "effective_date": "2012-07-01",
+    "disposition": "verified link",
+    "reason": "The enacted bill changes the statutory spirits threshold from weight to volume. The four-percent-by-volume boundary matches the APIS wholesale change.",
+    "instrument_id": "id-2012-h0516",
+    "provision": "§ 1, Idaho Code § 23-105",
+    "milestones": [
+      {
+        "date": "2012-02-14",
+        "label": "House passed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-03-15",
+        "label": "Senate passed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-03-23",
+        "label": "Governor signed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "date": "2012-07-01",
+        "label": "Effective",
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+      },
+      {
+        "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2012/legislation/H0516.pdf"
+      }
+    ]
+  },
+  {
+    "fips": "16",
+    "topic": "rts_keg_registration",
+    "effective_date": "2013-07-01",
+    "disposition": "verified link",
+    "reason": "Section 2 lowers the keg definition threshold from 7.75 to 5 gallons in the registration law. The legislature confirms the effective date. Other measures sharing July 1 do not amend that definition.",
+    "instrument_id": "id-2013-s1058",
+    "provision": "§ 2, Idaho Code § 23-1018(5)",
+    "milestones": [
+      {
+        "date": "2013-03-21",
+        "label": "Governor signed",
+        "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+      },
+      {
+        "date": "2013-07-01",
+        "label": "Effective",
+        "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2013/legislation/S1058.pdf#page=2"
+      },
+      {
+        "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+      }
+    ]
+  },
+  {
+    "fips": "41",
+    "topic": "udr_furn_alc_to_minors",
+    "effective_date": "2010-01-01",
+    "disposition": "verified link",
+    "reason": "HB 2246 further amends the SB 227 rule for parental or guardian permission at a private residence. Both enactments have the same effective date. The APIS exception maps to the provision in HB 2246.",
+    "instrument_id": "or-2009-hb2246",
+    "provision": "2009 Oregon Laws ch. 608 § 4, amending ORS 471.410 as amended by SB 227",
+    "milestones": [
+      {
+        "date": "2010-01-01",
+        "label": "Effective",
+        "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0608.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0608.html"
+      },
+      {
+        "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0412.html"
+      }
+    ]
+  }
+]

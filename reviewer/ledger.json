@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "hsf_insur_parity_alc_rel_treat",
+      "effective_date": "2010-01-01",
+      "disposition": "needs source",
+      "reason": "Washington phased in mental-health parity, but the legislative report does not establish that this alcohol-treatment deductible and service-limit change took effect on January 1, 2010.",
+      "instrument_id": null,
+      "provision": null,
+      "milestones": [],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2005-06/Htm/Bill%20Reports/House%20Historical/1154-S%20BRH%20APH.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "abp_whole_pricing_pract_and_rest",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "The initiative removed wholesale wine pricing restrictions and authorized different distribution arrangements. The APIS record adds a spirits licensing regime and removes coded wine pricing restrictions at the same boundary.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "Wholesale wine pricing and distribution provisions in Part II, and spirits licensing in §§ 103 and 105",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "abt_beer",
+      "effective_date": "2011-12-08",
+      "disposition": "conflicting evidence",
+      "reason": "The APIS boundary changes the control field. The new licensing provisions concern spirits, and the cited enactment does not establish a change to the beer excise rate.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§§ 103, 105 and 301",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "abt_distilled_spirits",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "The APIS row adds spirits wholesale and retail percentage fields. I-1183 established the new spirits license revenue fees, including 17 percent retail and 10 percent initial distribution. Section 301 addresses existing spirits taxes during the transition. The link does not imply that the initiative enacted every component of the APIS tax figures.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§§ 103(4), 105 and 301",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.630"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.055"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "abt_wine",
+      "effective_date": "2011-12-08",
+      "disposition": "conflicting evidence",
+      "reason": "The initiative rewrites wine pricing and distribution. The cited provisions do not establish a change to the wine excise rate at this boundary.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "Part II and § 301",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_retail_dist_beer",
+      "effective_date": "2011-12-08",
+      "disposition": "needs source",
+      "reason": "The same transition date appears in beer retail data. The initiative establishes private spirits retail, but the precise APIS beer coding boundary requires corroboration.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§ 103",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_retail_dist_spirits",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "The initiative creates the private retail spirits license. The provision matches APIS switching from state control to private licenses.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§ 103, codified at RCW 66.24.630",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.630"
+        },
+        {
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_retail_dist_wine",
+      "effective_date": "2011-12-08",
+      "disposition": "needs source",
+      "reason": "The initiative changes wine distribution practices. Evidence is still needed that the conditions match the specific retail system classification at this APIS boundary.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "Part II",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_whole_dist_beer",
+      "effective_date": "2011-12-08",
+      "disposition": "needs source",
+      "reason": "The initiative mentions licensed beer distributors, but the legal provision responsible for the APIS beer wholesale classification change is uncertain.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "Part II",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_whole_dist_spirits",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "The initiative creates the private spirits distributor license, matching the APIS wholesale transition.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§ 105, codified at RCW 66.24.055",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.055"
+        },
+        {
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "acs_whole_dist_wine",
+      "effective_date": "2011-12-08",
+      "disposition": "needs source",
+      "reason": "I-1183 rewrites wholesale distribution rules. The before-and-after APIS coding needs a citation to the provision that accounts for this system classification as distinct from pricing rules.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "Part II",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "rts_bev_serv_train_related_prac",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "Section 103 creates the responsible vendor program for spirits retailers, which supports the APIS addition of a voluntary off-premises training incentive.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§ 103(8), responsible vendor program",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.24.630"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "53",
+      "jurisdiction": "Washington",
+      "topic": "udr_min_age_for_off_prem_sllers",
+      "effective_date": "2011-12-08",
+      "disposition": "verified link",
+      "reason": "I-1183 adds a supervised exception for spirits sales by qualified grocery or specialty store employees ages 18–20.",
+      "instrument_id": "wa-2011-i-1183",
+      "provision": "§ 211, RCW 66.44.340",
+      "milestones": [
+        {
+          "date": "2011-11-08",
+          "label": "Voters approved initiative",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2011-12-08",
+          "label": "Initiative effective",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "date": "2012-06-01",
+          "label": "Private retail spirits sales began",
+          "url": "https://lcb.wa.gov/sites/default/files/publications/annual_report/FY2012-annual-report-final-web.pdf#page=4"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2011-12/Htm/Initiatives/Initiatives/INITIATIVE%201183.SL.htm"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=66.44.340"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "abp_whole_pricing_pract_and_rest",
+      "effective_date": "2011-07-01",
+      "disposition": "needs source",
+      "reason": "S1114 changes table wine and liquor-division authority and winery recordkeeping. Verify the separate APIS changes to beer and wine posted prices and hold periods against historical Idaho rules.",
+      "instrument_id": "id-2011-s1114",
+      "provision": "§§ 1–4",
+      "milestones": [
+        {
+          "date": "2011-03-25",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        },
+        {
+          "date": "2011-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2011/legislation/S1114.pdf#page=2"
+        },
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "acs_retail_dist_wine",
+      "effective_date": "2011-07-01",
+      "disposition": "verified link",
+      "reason": "The legislation adjusts state authority to sell wine above 16 percent ABV, while changing the definition of alcohol covered by the state liquor act.",
+      "instrument_id": "id-2011-s1114",
+      "provision": "§§ 1–3, Idaho Code §§ 23-105, 23-203 and 23-1302",
+      "milestones": [
+        {
+          "date": "2011-03-25",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        },
+        {
+          "date": "2011-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2011/legislation/S1114.pdf#page=2"
+        },
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "acs_whole_dist_wine",
+      "effective_date": "2011-07-01",
+      "disposition": "verified link",
+      "reason": "The legislation authorizes the division to import and distribute wine above 16 percent ABV and addresses wholesaling under the wine law.",
+      "instrument_id": "id-2011-s1114",
+      "provision": "§§ 1–3, Idaho Code §§ 23-105, 23-203 and 23-1302",
+      "milestones": [
+        {
+          "date": "2011-03-25",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        },
+        {
+          "date": "2011-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2011/legislation/S1114.pdf#page=2"
+        },
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2011/legislation/"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "acs_retail_dist_spirits",
+      "effective_date": "2012-07-01",
+      "disposition": "verified link",
+      "reason": "The enacted bill changes the statutory spirits threshold from weight to volume and revises state sale authority. The new four-percent-by-volume cutoff appears in the APIS retail coding.",
+      "instrument_id": "id-2012-h0516",
+      "provision": "§§ 1 and 3, Idaho Code §§ 23-105 and 23-203",
+      "milestones": [
+        {
+          "date": "2012-02-14",
+          "label": "House passed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-03-15",
+          "label": "Senate passed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-03-23",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2012/legislation/H0516.pdf"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "acs_whole_dist_spirits",
+      "effective_date": "2012-07-01",
+      "disposition": "verified link",
+      "reason": "The enacted bill changes the statutory spirits threshold from weight to volume. The four-percent-by-volume boundary matches the APIS wholesale change.",
+      "instrument_id": "id-2012-h0516",
+      "provision": "§ 1, Idaho Code § 23-105",
+      "milestones": [
+        {
+          "date": "2012-02-14",
+          "label": "House passed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-03-15",
+          "label": "Senate passed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-03-23",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "date": "2012-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2012/legislation/H0516/"
+        },
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2012/legislation/H0516.pdf"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "16",
+      "jurisdiction": "Idaho",
+      "topic": "rts_keg_registration",
+      "effective_date": "2013-07-01",
+      "disposition": "verified link",
+      "reason": "Section 2 lowers the keg definition threshold from 7.75 to 5 gallons in the registration law. The legislature confirms the effective date. Other measures sharing July 1 do not amend that definition.",
+      "instrument_id": "id-2013-s1058",
+      "provision": "§ 2, Idaho Code § 23-1018(5)",
+      "milestones": [
+        {
+          "date": "2013-03-21",
+          "label": "Governor signed",
+          "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+        },
+        {
+          "date": "2013-07-01",
+          "label": "Effective",
+          "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2013/legislation/S1058.pdf#page=2"
+        },
+        {
+          "url": "https://legislature.idaho.gov/sessioninfo/2013/law/"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "41",
+      "jurisdiction": "Oregon",
+      "topic": "udr_furn_alc_to_minors",
+      "effective_date": "2010-01-01",
+      "disposition": "verified link",
+      "reason": "HB 2246 further amends the SB 227 rule for parental or guardian permission at a private residence. Both enactments have the same effective date. The APIS exception maps to the provision in HB 2246.",
+      "instrument_id": "or-2009-hb2246",
+      "provision": "2009 Oregon Laws ch. 608 § 4, amending ORS 471.410 as amended by SB 227",
+      "milestones": [
+        {
+          "date": "2010-01-01",
+          "label": "Effective",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0608.html"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0608.html"
+        },
+        {
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2009orLaw0412.html"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "41",
+      "jurisdiction": "Oregon",
+      "topic": "pac_priority_treat",
+      "effective_date": "2013-08-09",
+      "disposition": "needs source",
+      "reason": "The Oregon Bulletin identifies a temporary alcohol and drug treatment rule certified effective August 9, with entry priorities. Confirm the specific inpatient and confidentiality provisions supporting the APIS alcohol coding.",
+      "instrument_id": "or-2013-mhs-7",
+      "provision": "MHS 7-2013 (temporary), OAR chapter 309 division 32",
+      "milestones": [],
+      "sources": [
+        {
+          "url": "https://ormswd2.synergydcs.com/HPRMWebDrawer/Record/5651548/File/document#page=123"
+        }
+      ],
+      "approval": "pending"
+    },
+    {
+      "fips": "41",
+      "jurisdiction": "Oregon",
+      "topic": "pad_priority_treat",
+      "effective_date": "2013-08-09",
+      "disposition": "needs source",
+      "reason": "The Oregon Bulletin identifies a temporary alcohol and drug treatment rule certified effective August 9. Confirm exact inpatient priority and confidentiality provisions before treating the two APIS rows as one rule.",
+      "instrument_id": "or-2013-mhs-7",
+      "provision": "MHS 7-2013 (temporary), OAR chapter 309 division 32",
+      "milestones": [],
+      "sources": [
+        {
+          "url": "https://ormswd2.synergydcs.com/HPRMWebDrawer/Record/5651548/File/document#page=123"
+        }
+      ],
+      "approval": "pending"
+    }
+  ]
+}

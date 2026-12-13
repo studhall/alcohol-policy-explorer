@@ -1,0 +1,32 @@
+[
+  {
+    "fips": "41",
+    "topic": "pac_priority_treat",
+    "effective_date": "2013-08-09",
+    "disposition": "needs source",
+    "reason": "The Oregon Bulletin identifies a temporary alcohol and drug treatment rule certified effective August 9, with entry priorities. Confirm the specific inpatient and confidentiality provisions supporting the APIS alcohol coding.",
+    "instrument_id": "or-2013-mhs-7",
+    "provision": "MHS 7-2013 (temporary), OAR chapter 309 division 32",
+    "milestones": [],
+    "sources": [
+      {
+        "url": "https://ormswd2.synergydcs.com/HPRMWebDrawer/Record/5651548/File/document#page=123"
+      }
+    ]
+  },
+  {
+    "fips": "41",
+    "topic": "pad_priority_treat",
+    "effective_date": "2013-08-09",
+    "disposition": "needs source",
+    "reason": "The Oregon Bulletin identifies a temporary alcohol and drug treatment rule certified effective August 9. Confirm exact inpatient priority and confidentiality provisions before treating the two APIS rows as one rule.",
+    "instrument_id": "or-2013-mhs-7",
+    "provision": "MHS 7-2013 (temporary), OAR chapter 309 division 32",
+    "milestones": [],
+    "sources": [
+      {
+        "url": "https://ormswd2.synergydcs.com/HPRMWebDrawer/Record/5651548/File/document#page=123"
+      }
+    ]
+  }
+]
